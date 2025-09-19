@@ -1,56 +1,8 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1758146085255,
+  "lastUpdate": 1758316350279,
   "repoUrl": "https://github.com/czlonkowski/n8n-mcp",
   "entries": {
     "n8n-mcp Benchmarks": [
-      {
-        "commit": {
-          "author": {
-            "name": "czlonkowski",
-            "username": "czlonkowski"
-          },
-          "committer": {
-            "name": "czlonkowski",
-            "username": "czlonkowski"
-          },
-          "id": "0976aeb318e3bc1ae4caaf8adcd63a3883141ad2",
-          "message": "Feature/n8n integration",
-          "timestamp": "2025-08-01T05:17:32Z",
-          "url": "https://github.com/czlonkowski/n8n-mcp/pull/112/commits/0976aeb318e3bc1ae4caaf8adcd63a3883141ad2"
-        },
-        "date": 1754027239875,
-        "tool": "customSmallerIsBetter",
-        "benches": [
-          {
-            "name": "sample - array sorting - small",
-            "value": 0.019,
-            "unit": "ms",
-            "range": 0.4205,
-            "extra": "52696 ops/sec"
-          },
-          {
-            "name": "sample - array sorting - large",
-            "value": 3.1798,
-            "unit": "ms",
-            "range": 0.5530999999999997,
-            "extra": "314 ops/sec"
-          },
-          {
-            "name": "sample - string concatenation",
-            "value": 0.0048,
-            "unit": "ms",
-            "range": 0.2802,
-            "extra": "209210 ops/sec"
-          },
-          {
-            "name": "sample - object creation",
-            "value": 0.0681,
-            "unit": "ms",
-            "range": 0.49139999999999995,
-            "extra": "14688 ops/sec"
-          }
-        ]
-      },
       {
         "commit": {
           "author": {
@@ -2500,6 +2452,58 @@ window.BENCHMARK_DATA = {
             "range": "0.482",
             "unit": "ms",
             "extra": "13518 ops/sec"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "56956555+czlonkowski@users.noreply.github.com",
+            "name": "Romuald Członkowski",
+            "username": "czlonkowski"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "f0338ea5cef7c92b8297554a89f9f7389665bfc7",
+          "message": "Merge pull request #209 from czlonkowski/feature/flexible-instance-config\n\nfeat: add flexible instance configuration support",
+          "timestamp": "2025-09-19T23:10:50+02:00",
+          "tree_id": "135aedeb8496eb984f450c055a52cac6593f86a0",
+          "url": "https://github.com/czlonkowski/n8n-mcp/commit/f0338ea5cef7c92b8297554a89f9f7389665bfc7"
+        },
+        "date": 1758316350027,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "sample - array sorting - small",
+            "value": 0.0192,
+            "range": "0.27380000000000004",
+            "unit": "ms",
+            "extra": "52163 ops/sec"
+          },
+          {
+            "name": "sample - array sorting - large",
+            "value": 3.2004,
+            "range": "0.5522999999999998",
+            "unit": "ms",
+            "extra": "312 ops/sec"
+          },
+          {
+            "name": "sample - string concatenation",
+            "value": 0.0046,
+            "range": "0.2634",
+            "unit": "ms",
+            "extra": "215796 ops/sec"
+          },
+          {
+            "name": "sample - object creation",
+            "value": 0.0665,
+            "range": "0.3735",
+            "unit": "ms",
+            "extra": "15046 ops/sec"
           }
         ]
       }
