@@ -1,56 +1,8 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1758316350279,
+  "lastUpdate": 1758321353988,
   "repoUrl": "https://github.com/czlonkowski/n8n-mcp",
   "entries": {
     "n8n-mcp Benchmarks": [
-      {
-        "commit": {
-          "author": {
-            "name": "czlonkowski",
-            "username": "czlonkowski"
-          },
-          "committer": {
-            "name": "czlonkowski",
-            "username": "czlonkowski"
-          },
-          "id": "72dfcfc2128e754eaf4962c3e92b6e8b7bb3b657",
-          "message": "Feature/n8n integration",
-          "timestamp": "2025-08-01T06:04:17Z",
-          "url": "https://github.com/czlonkowski/n8n-mcp/pull/112/commits/72dfcfc2128e754eaf4962c3e92b6e8b7bb3b657"
-        },
-        "date": 1754028412905,
-        "tool": "customSmallerIsBetter",
-        "benches": [
-          {
-            "name": "sample - array sorting - small",
-            "value": 0.0195,
-            "unit": "ms",
-            "range": 0.2806,
-            "extra": "51174 ops/sec"
-          },
-          {
-            "name": "sample - array sorting - large",
-            "value": 3.2385,
-            "unit": "ms",
-            "range": 0.6840999999999999,
-            "extra": "309 ops/sec"
-          },
-          {
-            "name": "sample - string concatenation",
-            "value": 0.0052,
-            "unit": "ms",
-            "range": 0.3048,
-            "extra": "190765 ops/sec"
-          },
-          {
-            "name": "sample - object creation",
-            "value": 0.0712,
-            "unit": "ms",
-            "range": 0.37149999999999994,
-            "extra": "14040 ops/sec"
-          }
-        ]
-      },
       {
         "commit": {
           "author": {
@@ -2504,6 +2456,58 @@ window.BENCHMARK_DATA = {
             "range": "0.3735",
             "unit": "ms",
             "extra": "15046 ops/sec"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "56956555+czlonkowski@users.noreply.github.com",
+            "name": "Romuald Członkowski",
+            "username": "czlonkowski"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "bc1cc109b5a127767b76f152a14217c7971ba93c",
+          "message": "Merge pull request #211 from czlonkowski/fix/multi-tenant-header-extraction\n\nFix: Extract instance context from HTTP headers for multi-tenant support",
+          "timestamp": "2025-09-20T00:34:12+02:00",
+          "tree_id": "b683044402270d7621b307cf9a204fa289699b7b",
+          "url": "https://github.com/czlonkowski/n8n-mcp/commit/bc1cc109b5a127767b76f152a14217c7971ba93c"
+        },
+        "date": 1758321353550,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "sample - array sorting - small",
+            "value": 0.0194,
+            "range": "0.2546",
+            "unit": "ms",
+            "extra": "51644 ops/sec"
+          },
+          {
+            "name": "sample - array sorting - large",
+            "value": 3.1773,
+            "range": "0.6884999999999999",
+            "unit": "ms",
+            "extra": "315 ops/sec"
+          },
+          {
+            "name": "sample - string concatenation",
+            "value": 0.0048,
+            "range": "0.2711",
+            "unit": "ms",
+            "extra": "208697 ops/sec"
+          },
+          {
+            "name": "sample - object creation",
+            "value": 0.066,
+            "range": "0.322",
+            "unit": "ms",
+            "extra": "15144 ops/sec"
           }
         ]
       }
